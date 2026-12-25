@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="مُنظّم — تطبيق موبايل عربي لتنظيم الجدول اليومي وجدول الامتحانات والمذاكرة مع مزامنة Google Calendar و Instinct" />
+  <meta name="theme-color" content="#0d6b66" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="مُنظّم" />
+  <title>مُنظّم — جدول ملك | خريف 2026-2027</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="./icon-512.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="18" rx="3"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+            <path d="M9 16l2 2 4-4"></path>
+          </svg>
+        </div>
+        <div>
+          <h1>مُنظّم — جدول ملك</h1>
+          <p id="headerDate"></p>
+        </div>
+      </div>
+
+      <nav class="desktop-nav" aria-label="التنقل الرئيسي">
+        <button data-tab="today" class="tab-trigger active">اليوم</button>
+        <button data-tab="exams" class="tab-trigger">الامتحانات (7)</button>
+        <button data-tab="study" class="tab-trigger">المذاكرة</button>
+        <button data-tab="sync" class="tab-trigger">الربط</button>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggleBtn" type="button" class="btn btn-sm" title="تغيير المظهر">◐</button>
+        <button id="shareInstinctTopBtn" type="button" class="btn btn-sm" title="مشاركة مع Instinct">Instinct</button>
+        <button id="openAddModalBtn" type="button" class="btn btn-primary btn-sm">+ إضافة</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Today -->
+      <section id="view-today" class="view">
+        <div class="grid-summary">
+          <div class="card summary-main">
+            <div class="summary-stats">
+              <div class="row small muted">
+                <span>إنجاز اليوم</span>
+                <span id="sampleBadge" class="badge hidden" style="border:1px solid var(--border);">بيانات تجريبية</span>
+              </div>
+              <div class="row" style="align-items:baseline; margin-top:4px;">
+                <span id="todayDoneCount" class="summary-count tabular">0</span>
+                <span class="small muted">من <span id="todayTotalCount" class="tabular">0</span> مهام</span>
+              </div>
+              <div class="progress-track"><div id="todayProgressBar" class="progress-fill" style="width:0%"></div></div>
+              <p id="todayMinutesText" class="small muted" style="margin:6px 0 0;"></p>
+            </div>
+            <div class="ring-wrap">
+              <svg width="64" height="64" viewBox="0 0 64 64">
+                <circle cx="32" cy="32" r="26" fill="none" stroke="var(--border)" stroke-width="6"></circle>
+                <circle id="todayRing" class="ring-fg" cx="32" cy="32" r="26" fill="none" stroke="var(--primary)" stroke-width="6" stroke-linecap="round" stroke-dasharray="163.36" stroke-dashoffset="163.36"></circle>
+              </svg>
+              <span id="todayPercent" class="tabular">0%</span>
+            </div>
+          </div>
+
+          <div class="card stack" style="justify-content:space-between; gap:8px;">
+            <div class="small muted">أقرب امتحان</div>
+            <div id="nextExamBox"></div>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div class="date-nav">
+            <button id="prevDayBtn" type="button" class="btn btn-sm" style="border:0;">→</button>
+            <input id="selectedDateInput" type="date" class="tabular" />
+            <button id="todayBtn" type="button" class="btn btn-sm" style="border:0; color:var(--primary);">اليوم</button>
+            <button id="nextDayBtn" type="button" class="btn btn-sm" style="border:0;">←</button>
+          </div>
+          <div class="chip-row" id="categoryFilterBar">
+            <button data-cat="all" class="chip active">الكل</button>
+            <button data-cat="study" class="chip">مذاكرة</button>
+            <button data-cat="class" class="chip">محاضرة</button>
+            <button data-cat="exam" class="chip">امتحان</button>
+            <button data-cat="personal" class="chip">شخصي</button>
+          </div>
+        </div>
+
+        <div id="todayList" class="task-list"></div>
+      </section>
+
+      <!-- Exams -->
+      <section id="view-exams" class="view hidden">
+        <div class="row-between">
+          <div>
+            <h2 style="margin:0; font-size:1.05rem;">جدول الامتحانات</h2>
+            <p class="small muted" style="margin:2px 0 0;">عدّاد تنازلي وتوزيع تلقائي للدروس على الأيام المتاحة</p>
+          </div>
+          <div class="row">
+            <button id="openAutoPlanBtn" type="button" class="btn btn-sm">وزّع المذاكرة تلقائياً</button>
+            <button id="openAddExamBtn" type="button" class="btn btn-primary btn-sm">+ امتحان</button>
+          </div>
+        </div>
+        <div id="examsList" class="grid-2"></div>
+      </section>
+
+      <!-- Study -->
+      <section id="view-study" class="view hidden">
+        <div class="grid-2">
+          <div class="card timer-card">
+            <div class="row-between" style="width:100%;">
+              <h2 style="margin:0; font-size:0.95rem;">جلسة تركيز (Pomodoro)</h2>
+              <div class="preset-group">
+                <button data-preset="25" class="preset-btn active">25 د</button>
+                <button data-preset="50" class="preset-btn">50 د</button>
+                <button data-preset="5" class="preset-btn">راحة 5</button>
+              </div>
+            </div>
+            <div class="timer-ring-wrap">
+              <svg width="192" height="192" viewBox="0 0 192 192">
+                <circle cx="96" cy="96" r="84" fill="none" stroke="var(--border)" stroke-width="10"></circle>
+                <circle id="timerRing" class="ring-fg" cx="96" cy="96" r="84" fill="none" stroke="var(--primary)" stroke-width="10" stroke-linecap="round" stroke-dasharray="527.79" stroke-dashoffset="0"></circle>
+              </svg>
+              <div class="timer-center">
+                <span id="timerDisplay" class="timer-digits tabular">25:00</span>
+                <span id="timerModeLabel" class="small muted">جاهز للتركيز</span>
+              </div>
+            </div>
+            <select id="timerSubjectSelect" aria-label="اختر المادة"></select>
+            <div class="row" style="width:100%;">
+              <button id="timerToggleBtn" type="button" class="btn btn-primary" style="flex:1;">ابدأ</button>
+              <button id="timerResetBtn" type="button" class="btn">إعادة</button>
+              <button id="timerLogNowBtn" type="button" class="btn">سجّل</button>
+            </div>
+          </div>
+
+          <div class="stack">
+            <div class="form-grid-2">
+              <div class="card">
+                <div class="small muted">مذاكرة اليوم</div>
+                <div id="statTodayMinutes" class="summary-count tabular" style="margin-top:4px;">0 د</div>
+              </div>
+              <div class="card">
+                <div class="small muted">إجمالي الأسبوع</div>
+                <div id="statWeekMinutes" class="summary-count tabular" style="margin-top:4px;">0 س</div>
+              </div>
+            </div>
+            <div class="card stack">
+              <h3 style="margin:0; font-size:0.92rem;">تقدم المواد</h3>
+              <div id="subjectsProgressList" class="stack"></div>
+            </div>
+            <div class="card">
+              <h3 style="margin:0 0 8px; font-size:0.92rem;">آخر جلسات التركيز</h3>
+              <div id="recentSessionsList"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sync -->
+      <section id="view-sync" class="view hidden">
+        <div class="card stack">
+          <h2 style="margin:0; font-size:1.05rem;">الربط بين مُنظّم و Google Calendar و Instinct</h2>
+          <p class="small muted" style="margin:0;">Google Calendar هو الوسيط المشترك: جدولك يروح هناك أوتوماتيك، و<strong>Instinct</strong> بيشوفه ويفكّرك بيه ويعدّل معاك بالرسائل.</p>
+          <div class="grid-3">
+            <div class="step-box"><strong>1. مُنظّم</strong><span class="muted">جدولك وامتحاناتك وPomodoro</span></div>
+            <div class="step-box highlight"><strong style="color:var(--primary);">2. Google Calendar</strong><span class="muted">الجسر المركزي</span></div>
+            <div class="step-box"><strong>3. Instinct + الشات</strong><span class="muted">تذكيرات وتعديل بالرسائل</span></div>
+          </div>
+        </div>
+
+        <div class="card stack">
+          <div class="row-between">
+            <h3 style="margin:0; font-size:0.95rem;">مزامنة حيّة بالاتجاهين (Google Calendar API)</h3>
+            <span id="gcalStatusBadge" class="badge" style="border:1px solid var(--border);">غير متصل</span>
+          </div>
+          <p class="small muted" style="margin:0;">أدخل Google OAuth 2.0 Web Client ID (من Google Cloud Console) عشان تسجّل دخول بحسابك وتزامن كل المهام والامتحانات مع تقويم مخصّص باسم <code>مُنظّم</code>.</p>
+          <div class="row">
+            <input id="gcalClientIdInput" type="text" placeholder="xxxxx.apps.googleusercontent.com" style="flex:1; min-width:200px;" dir="ltr" />
+            <button id="gcalSaveClientBtn" type="button" class="btn btn-sm">حفظ</button>
+          </div>
+          <div class="row">
+            <button id="gcalConnectBtn" type="button" class="btn btn-primary btn-sm">تسجيل الدخول بـ Google</button>
+            <button id="gcalSyncNowBtn" type="button" class="btn btn-sm">مزامنة الآن</button>
+            <button id="gcalDisconnectBtn" type="button" class="btn btn-sm btn-danger hidden">قطع الاتصال</button>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card stack">
+            <h3 style="margin:0; font-size:0.95rem;">تصدير / استيراد ملف .ics</h3>
+            <p class="small muted" style="margin:0;">شغال فوراً بدون أي إعدادات: صدّر ملف تقويم وارفعه على Google Calendar أو استورد مواعيدك هنا.</p>
+            <div class="row">
+              <button id="exportIcsBtn" type="button" class="btn btn-primary" style="flex:1;">تصدير .ics</button>
+              <label for="importIcsInput" class="btn" style="flex:1; text-align:center;">استيراد .ics</label>
+              <input id="importIcsInput" type="file" accept=".ics,text/calendar" class="hidden" />
+            </div>
+          </div>
+
+          <div class="card stack">
+            <h3 style="margin:0; font-size:0.95rem;">مشاركة سريعة مع Instinct</h3>
+            <textarea id="instinctSummaryPreview" readonly rows="4" style="resize:none;"></textarea>
+            <div class="row">
+              <button id="copyInstinctBtn" type="button" class="btn btn-primary" style="flex:1;">نسخ لـ Instinct</button>
+              <button id="nativeShareBtn" type="button" class="btn">مشاركة</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card row-between">
+          <span class="small muted">نسخة احتياطية من بياناتك</span>
+          <div class="row">
+            <button id="exportJsonBtn" type="button" class="btn btn-sm">تصدير JSON</button>
+            <label for="importJsonInput" class="btn btn-sm">استعادة JSON</label>
+            <input id="importJsonInput" type="file" accept="application/json" class="hidden" />
+            <button id="clearDataBtn" type="button" class="btn btn-sm btn-danger">مسح الكل</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Bottom Mobile Nav -->
+  <nav class="bottom-nav" aria-label="التنقل السفلي">
+    <button data-tab="today" class="tab-trigger active"><span class="pill">▦</span><span>اليوم</span></button>
+    <button data-tab="exams" class="tab-trigger"><span class="pill">◈</span><span>الامتحانات</span></button>
+    <button data-tab="study" class="tab-trigger"><span class="pill">◷</span><span>المذاكرة</span></button>
+    <button data-tab="sync" class="tab-trigger"><span class="pill">↻</span><span>الربط</span></button>
+  </nav>
+
+  <!-- Task Modal -->
+  <div id="taskModal" class="modal-backdrop hidden">
+    <div class="modal-panel stack">
+      <div class="row-between">
+        <h3 id="taskModalTitle" style="margin:0;">إضافة مهمة / جلسة</h3>
+        <button data-close="taskModal" type="button" class="btn btn-sm">✕</button>
+      </div>
+      <form id="taskForm" class="stack">
+        <input type="hidden" id="taskId" />
+        <div><label class="field-label" for="taskTitle">العنوان</label><input id="taskTitle" type="text" required placeholder="مثال: مراجعة الفصل الثالث فيزياء" /></div>
+        <div class="form-grid-2">
+          <div>
+            <label class="field-label" for="taskCategory">النوع</label>
+            <select id="taskCategory">
+              <option value="study">مذاكرة</option>
+              <option value="class">محاضرة / درس</option>
+              <option value="exam">امتحان</option>
+              <option value="personal">شخصي</option>
+            </select>
+          </div>
+          <div><label class="field-label" for="taskSubject">المادة</label><input id="taskSubject" type="text" placeholder="فيزياء" /></div>
+        </div>
+        <div class="form-grid-3">
+          <div><label class="field-label" for="taskDate">التاريخ</label><input id="taskDate" type="date" required /></div>
+          <div><label class="field-label" for="taskStart">البداية</label><input id="taskStart" type="time" required /></div>
+          <div><label class="field-label" for="taskDuration">المدة (د)</label><input id="taskDuration" type="number" min="10" max="480" step="5" value="60" required /></div>
+        </div>
+        <div><label class="field-label" for="taskNotes">ملاحظات</label><textarea id="taskNotes" rows="2"></textarea></div>
+        <div class="row">
+          <button type="submit" class="btn btn-primary" style="flex:1;">حفظ</button>
+          <button type="button" data-close="taskModal" class="btn">إلغاء</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Exam Modal -->
+  <div id="examModal" class="modal-backdrop hidden">
+    <div class="modal-panel stack">
+      <div class="row-between">
+        <h3 id="examModalTitle" style="margin:0;">إضافة امتحان</h3>
+        <button data-close="examModal" type="button" class="btn btn-sm">✕</button>
+      </div>
+      <form id="examForm" class="stack">
+        <input type="hidden" id="examId" />
+        <div><label class="field-label" for="examSubject">اسم المادة</label><input id="examSubject" type="text" required /></div>
+        <div class="form-grid-3">
+          <div><label class="field-label" for="examDate">التاريخ</label><input id="examDate" type="date" required /></div>
+          <div><label class="field-label" for="examTime">الوقت</label><input id="examTime" type="time" value="09:00" required /></div>
+          <div><label class="field-label" for="examDuration">المدة (د)</label><input id="examDuration" type="number" min="30" max="300" step="15" value="120" required /></div>
+        </div>
+        <div><label class="field-label" for="examLocation">المكان / اللجنة</label><input id="examLocation" type="text" /></div>
+        <div><label class="field-label" for="examTopics">الدروس / الشباتر (كل سطر درس)</label><textarea id="examTopics" rows="4"></textarea></div>
+        <div class="row">
+          <button type="submit" class="btn btn-primary" style="flex:1;">حفظ الامتحان</button>
+          <button type="button" data-close="examModal" class="btn">إلغاء</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Auto Plan Modal -->
+  <div id="autoPlanModal" class="modal-backdrop hidden">
+    <div class="modal-panel stack">
+      <div class="row-between">
+        <h3 style="margin:0;">توزيع المذاكرة تلقائياً</h3>
+        <button data-close="autoPlanModal" type="button" class="btn btn-sm">✕</button>
+      </div>
+      <form id="autoPlanForm" class="stack">
+        <div><label class="field-label" for="planExamSelect">اختر الامتحان</label><select id="planExamSelect"></select></div>
+        <div class="form-grid-2">
+          <div><label class="field-label" for="planStartTime">بداية المذاكرة</label><input id="planStartTime" type="time" value="17:00" /></div>
+          <div><label class="field-label" for="planBlockMinutes">مدة الجلسة (د)</label><input id="planBlockMinutes" type="number" min="30" max="180" step="15" value="60" /></div>
+        </div>
+        <div class="row">
+          <button type="submit" class="btn btn-primary" style="flex:1;">ولّد الجدول الآن</button>
+          <button type="button" data-close="autoPlanModal" class="btn">إلغاء</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./gcal.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

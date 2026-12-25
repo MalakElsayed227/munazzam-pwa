@@ -1,0 +1,786 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Munazzam//Malak Fall 2026-2027//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مُنظّم — جدول ملك (خريف 2026-2027)
+X-WR-TIMEZONE:Africa/Cairo
+BEGIN:VTIMEZONE
+TZID:Africa/Cairo
+BEGIN:STANDARD
+DTSTART:19701030T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0200
+TZNAME:EET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:exam-ex-issues@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20261229T113000
+DTEND;TZID=Africa/Cairo:20261229T133000
+SUMMARY:امتحان: قضايا مجتمعيه — قضايا مجتمعية SIM محرم بك
+DESCRIPTION:المقرر: قضايا مجتمعية SIM محرم بك (040000100)\nرقم الجلوس: 20\nالمكان: قسم الفيزياء معمل المستوي الثالث - محرم بك\n\nقائمة المراجعة:\n• قراءة وتلخيص المحاضرات الأولى\n• قراءة وتلخيص باقي المنهج والمصطلحات\n• مراجعة الأسئلة المقالية والـ MCQ\n• مراجعة نهائية ليلة الامتحان
+LOCATION:قسم الفيزياء معمل المستوي الثالث - محرم بك
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:بكرة امتحان: قضايا مجتمعيه (جلوس 20)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:بعد ساعتين امتحان: قضايا مجتمعيه — قسم الفيزياء معمل المستوي الثالث - محرم بك
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exam-ex-game@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270102T090000
+DTEND;TZID=Africa/Cairo:20270102T110000
+SUMMARY:امتحان: Game Prog — برمجة الألعاب
+DESCRIPTION:المقرر: برمجة الألعاب (04170205)\nرقم الجلوس: 22\nالمكان: أمام مدرج 9 - الشاطبي\n\nقائمة المراجعة:\n• Game Loop & Architecture\n• Physics\, Vectors & Collision\n• Sprites\, Animation & AI Basics\n• حل كود ومسائل وامتحانات سابقة
+LOCATION:أمام مدرج 9 - الشاطبي
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:بكرة امتحان: Game Prog (جلوس 22)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:بعد ساعتين امتحان: Game Prog — أمام مدرج 9 - الشاطبي
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exam-ex-ds@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270104T140000
+DTEND;TZID=Africa/Cairo:20270104T160000
+SUMMARY:امتحان: Data Structure — تراكيب بيانات
+DESCRIPTION:المقرر: تراكيب بيانات (04170206)\nرقم الجلوس: 3\nالمكان: قاعة 10 - الشاطبي\n\nقائمة المراجعة:\n• Complexity (Big-O) & Arrays / Linked Lists\n• Stacks\, Queues & Recursion\n• Trees\, BST & Heaps\n• Graphs\, Hashing & Sorting + Past Exams
+LOCATION:قاعة 10 - الشاطبي
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:بكرة امتحان: Data Structure (جلوس 3)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:بعد ساعتين امتحان: Data Structure — قاعة 10 - الشاطبي
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exam-ex-dsci@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270109T090000
+DTEND;TZID=Africa/Cairo:20270109T110000
+SUMMARY:امتحان: Data Science — أدوات حسابية لعلم البيانات
+DESCRIPTION:المقرر: أدوات حسابية لعلم البيانات (04170204)\nرقم الجلوس: 18\nالمكان: قاعة 10 - الشاطبي\n\nقائمة المراجعة:\n• Data Cleaning & Preprocessing (Pandas/NumPy)\n• Statistics\, Probability & EDA\n• Visualization & Core ML Algorithms\n• Evaluation Metrics & Past Exams
+LOCATION:قاعة 10 - الشاطبي
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:بكرة امتحان: Data Science (جلوس 18)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:بعد ساعتين امتحان: Data Science — قاعة 10 - الشاطبي
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exam-ex-math@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270112T090000
+DTEND;TZID=Africa/Cairo:20270112T110000
+SUMMARY:امتحان: Math 3 — رياضيات (3)
+DESCRIPTION:المقرر: رياضيات (3) (04170201)\nرقم الجلوس: 3\nالمكان: م 7 - الشاطبي\n\nقائمة المراجعة:\n• مراجعة القوانين الأساسية لكل الشباتر\n• حل مسائل الشيتات (الجزء الأول)\n• حل مسائل الشيتات (الجزء الثاني)\n• حل امتحانات سنين سابقة بالوقت
+LOCATION:م 7 - الشاطبي
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:بكرة امتحان: Math 3 (جلوس 3)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:بعد ساعتين امتحان: Math 3 — م 7 - الشاطبي
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exam-ex-mm@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270117T090000
+DTEND;TZID=Africa/Cairo:20270117T110000
+SUMMARY:امتحان: Multimedia — نظم الوسائط المتعددة
+DESCRIPTION:المقرر: نظم الوسائط المتعددة (04170208)\nرقم الجلوس: 88\nالمكان: دور 2 مبنى ب الطرقة - الشاطبي\n\nقائمة المراجعة:\n• Images\, Color Models & Representation\n• Audio & Video Formats\n• Compression (Huffman\, LZW\, JPEG\, MPEG)\n• حل مسائل الضغط وامتحانات سابقة
+LOCATION:دور 2 مبنى ب الطرقة - الشاطبي
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:بكرة امتحان: Multimedia (جلوس 88)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:بعد ساعتين امتحان: Multimedia — دور 2 مبنى ب الطرقة - الشاطبي
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exam-ex-sw@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270121T090000
+DTEND;TZID=Africa/Cairo:20270121T110000
+SUMMARY:امتحان: Software — نظرية هندسة البرمجيات
+DESCRIPTION:المقرر: نظرية هندسة البرمجيات (04170207)\nرقم الجلوس: 30\nالمكان: أمام مدرج 9 - الشاطبي\n\nقائمة المراجعة:\n• SDLC\, Process Models & Agile\n• Requirements & UML Diagrams\n• Design Patterns\, Architecture & Testing\n• مراجعة شاملة وحل امتحانات سابقة
+LOCATION:أمام مدرج 9 - الشاطبي
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:بكرة امتحان: Software (جلوس 30)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:بعد ساعتين امتحان: Software — أمام مدرج 9 - الشاطبي
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-1225-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20261225T140000
+DTEND;TZID=Africa/Cairo:20261225T153000
+SUMMARY:مذاكرة: قضايا مجتمعيه — قراءة وتلخيص الجزء الأول
+DESCRIPTION:بداية خفيفة للمادة الأولى
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: قضايا مجتمعيه — قراءة وتلخيص الجزء الأول
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-1225-2@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20261225T160000
+DTEND;TZID=Africa/Cairo:20261225T173000
+SUMMARY:مذاكرة: Data Structure — تأسيس بدري: Big-O & Linked Lists
+DESCRIPTION:مهم عشان بعد Game Prog فيه يومين بس!
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Data Structure — تأسيس بدري: Big-O & Linked Lists
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-1225-3@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20261225T200000
+DTEND;TZID=Africa/Cairo:20261225T210000
+SUMMARY:راحة: راحة ووقت شخصي
+DESCRIPTION:فصلي مخك عشان الطاقة تكمّل
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: راحة: راحة ووقت شخصي
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-1226-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20261226T120000
+DTEND;TZID=Africa/Cairo:20261226T133000
+SUMMARY:مذاكرة: قضايا مجتمعيه — باقي منهج قضايا مجتمعيه + مصطلحات
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: قضايا مجتمعيه — باقي منهج قضايا مجتمعيه + مصطلحات
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-1226-2@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20261226T150000
+DTEND;TZID=Africa/Cairo:20261226T163000
+SUMMARY:مذاكرة: Game Prog — بداية بدري: Game Loop & Architecture
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Game Prog — بداية بدري: Game Loop & Architecture
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-1226-3@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20261226T180000
+DTEND;TZID=Africa/Cairo:20261226T193000
+SUMMARY:مذاكرة: Data Structure — Stacks\, Queues & Recursion
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Data Structure — Stacks\, Queues & Recursion
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-1227-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20261227T120000
+DTEND;TZID=Africa/Cairo:20261227T134500
+SUMMARY:مذاكرة: قضايا مجتمعيه — حل أسئلة ومراجعة نقاط الحفظ
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: قضايا مجتمعيه — حل أسئلة ومراجعة نقاط الحفظ
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-1227-2@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20261227T150000
+DTEND;TZID=Africa/Cairo:20261227T163000
+SUMMARY:مذاكرة: Game Prog — Physics\, Vectors & Collision
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Game Prog — Physics\, Vectors & Collision
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-1228-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20261228T120000
+DTEND;TZID=Africa/Cairo:20261228T140000
+SUMMARY:مذاكرة: قضايا مجتمعيه — مراجعة نهائية شاملة ليلة الامتحان
+DESCRIPTION:جهّزي بطاقة الكلية ومكان اللجنة: معمل الفيزياء - محرم بك (جلوس 20)
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: قضايا مجتمعيه — مراجعة نهائية شاملة ليلة الامتحان
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-1228-2@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20261228T160000
+DTEND;TZID=Africa/Cairo:20261228T170000
+SUMMARY:مذاكرة: Data Structure — تثبيت Trees & BST (خفيف)
+DESCRIPTION:نوم بدري قبل امتحان 11:30 ص
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Data Structure — تثبيت Trees & BST (خفيف)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-1229-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20261229T143000
+DTEND;TZID=Africa/Cairo:20261229T160000
+SUMMARY:راحة: راحة بعد امتحان قضايا مجتمعيه
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: راحة: راحة بعد امتحان قضايا مجتمعيه
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-1229-2@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20261229T170000
+DTEND;TZID=Africa/Cairo:20261229T190000
+SUMMARY:مذاكرة: Game Prog — استكمال Game Loop & Physics
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Game Prog — استكمال Game Loop & Physics
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-1230-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20261230T120000
+DTEND;TZID=Africa/Cairo:20261230T140000
+SUMMARY:مذاكرة: Game Prog — Sprites\, Animation & AI Basics
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Game Prog — Sprites\, Animation & AI Basics
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-1230-2@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20261230T153000
+DTEND;TZID=Africa/Cairo:20261230T173000
+SUMMARY:مذاكرة: Game Prog — تمارين كود ومسائل عملية
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Game Prog — تمارين كود ومسائل عملية
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-1230-3@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20261230T190000
+DTEND;TZID=Africa/Cairo:20261230T203000
+SUMMARY:مذاكرة: Data Structure — مراجعة سريعة Heaps & Graphs
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Data Structure — مراجعة سريعة Heaps & Graphs
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-1231-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20261231T120000
+DTEND;TZID=Africa/Cairo:20261231T140000
+SUMMARY:مذاكرة: Game Prog — حل امتحانات سابقة Game Prog
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Game Prog — حل امتحانات سابقة Game Prog
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-1231-2@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20261231T153000
+DTEND;TZID=Africa/Cairo:20261231T171500
+SUMMARY:مذاكرة: Data Structure — Hashing & Sorting Algorithms
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Data Structure — Hashing & Sorting Algorithms
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0101-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270101T120000
+DTEND;TZID=Africa/Cairo:20270101T140000
+SUMMARY:مذاكرة: Game Prog — مراجعة نهائية Game Prog + ملخص القوانين
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Game Prog — مراجعة نهائية Game Prog + ملخص القوانين
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0101-2@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270101T160000
+DTEND;TZID=Africa/Cairo:20270101T173000
+SUMMARY:مذاكرة: Game Prog — حل نموذج امتحان بالوقت
+DESCRIPTION:امتحانك بكرة 9 ص أمام مدرج 9 - الشاطبي (جلوس 22)
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Game Prog — حل نموذج امتحان بالوقت
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0102-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270102T120000
+DTEND;TZID=Africa/Cairo:20270102T133000
+SUMMARY:راحة: راحة بعد امتحان Game Prog
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: راحة: راحة بعد امتحان Game Prog
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0102-2@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270102T150000
+DTEND;TZID=Africa/Cairo:20270102T170000
+SUMMARY:مذاكرة: Data Structure — مكثف: Linked Lists\, Stacks\, Queues
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Data Structure — مكثف: Linked Lists\, Stacks\, Queues
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0102-3@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270102T180000
+DTEND;TZID=Africa/Cairo:20270102T200000
+SUMMARY:مذاكرة: Data Structure — مكثف: Trees\, BST & Heaps
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Data Structure — مكثف: Trees\, BST & Heaps
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0103-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270103T110000
+DTEND;TZID=Africa/Cairo:20270103T130000
+SUMMARY:مذاكرة: Data Structure — Graphs\, Hashing & Sorting
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Data Structure — Graphs\, Hashing & Sorting
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0103-2@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270103T150000
+DTEND;TZID=Africa/Cairo:20270103T170000
+SUMMARY:مذاكرة: Data Structure — حل امتحانات سابقة Trace & Code
+DESCRIPTION:امتحانك بكرة 2 م قاعة 10 - الشاطبي (جلوس 3)
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Data Structure — حل امتحانات سابقة Trace & Code
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0103-3@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270103T190000
+DTEND;TZID=Africa/Cairo:20270103T203000
+SUMMARY:مذاكرة: Data Structure — تثبيت الأفكار الصعبة فقط
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Data Structure — تثبيت الأفكار الصعبة فقط
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0104-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270104T103000
+DTEND;TZID=Africa/Cairo:20270104T120000
+SUMMARY:مذاكرة: Data Structure — مراجعة سريعة قبل امتحان 2 م
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Data Structure — مراجعة سريعة قبل امتحان 2 م
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0104-2@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270104T170000
+DTEND;TZID=Africa/Cairo:20270104T190000
+SUMMARY:راحة: إجازة مسائية بعد ضغط أول 3 امتحانات 🎉
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: راحة: إجازة مسائية بعد ضغط أول 3 امتحانات 🎉
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0105-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270105T120000
+DTEND;TZID=Africa/Cairo:20270105T140000
+SUMMARY:مذاكرة: Data Science — Data Cleaning & Pandas / NumPy
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Data Science — Data Cleaning & Pandas / NumPy
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0105-2@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270105T160000
+DTEND;TZID=Africa/Cairo:20270105T173000
+SUMMARY:مذاكرة: Math 3 — تأسيس بدري: قوانين الشابتر الأول
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Math 3 — تأسيس بدري: قوانين الشابتر الأول
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0106-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270106T120000
+DTEND;TZID=Africa/Cairo:20270106T140000
+SUMMARY:مذاكرة: Data Science — Statistics\, Probability & EDA
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Data Science — Statistics\, Probability & EDA
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0106-2@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270106T160000
+DTEND;TZID=Africa/Cairo:20270106T173000
+SUMMARY:مذاكرة: Math 3 — تمارين شيت الجزء الأول
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Math 3 — تمارين شيت الجزء الأول
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0107-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270107T120000
+DTEND;TZID=Africa/Cairo:20270107T140000
+SUMMARY:مذاكرة: Data Science — Visualization & Core ML Algorithms
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Data Science — Visualization & Core ML Algorithms
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0107-2@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270107T160000
+DTEND;TZID=Africa/Cairo:20270107T173000
+SUMMARY:مذاكرة: Data Science — Evaluation Metrics & حسابات
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Data Science — Evaluation Metrics & حسابات
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0108-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270108T120000
+DTEND;TZID=Africa/Cairo:20270108T140000
+SUMMARY:مذاكرة: Data Science — حل امتحانات سابقة Data Science
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Data Science — حل امتحانات سابقة Data Science
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0108-2@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270108T160000
+DTEND;TZID=Africa/Cairo:20270108T173000
+SUMMARY:مذاكرة: Data Science — مراجعة نهائية ليلة الامتحان
+DESCRIPTION:امتحانك بكرة 9 ص قاعة 10 - الشاطبي (جلوس 18)
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Data Science — مراجعة نهائية ليلة الامتحان
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0109-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270109T120000
+DTEND;TZID=Africa/Cairo:20270109T133000
+SUMMARY:راحة: راحة بعد امتحان Data Science
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: راحة: راحة بعد امتحان Data Science
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0109-2@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270109T153000
+DTEND;TZID=Africa/Cairo:20270109T173000
+SUMMARY:مذاكرة: Math 3 — حل مسائل شيت Math 3 (الجزء الأول)
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Math 3 — حل مسائل شيت Math 3 (الجزء الأول)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0110-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270110T113000
+DTEND;TZID=Africa/Cairo:20270110T133000
+SUMMARY:مذاكرة: Math 3 — حل مسائل شيت Math 3 (الجزء الثاني)
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Math 3 — حل مسائل شيت Math 3 (الجزء الثاني)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0110-2@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270110T153000
+DTEND;TZID=Africa/Cairo:20270110T173000
+SUMMARY:مذاكرة: Math 3 — تجميع القوانين والحالات الشاذة
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Math 3 — تجميع القوانين والحالات الشاذة
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0111-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270111T113000
+DTEND;TZID=Africa/Cairo:20270111T133000
+SUMMARY:مذاكرة: Math 3 — حل امتحانين Math 3 بالوقت
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Math 3 — حل امتحانين Math 3 بالوقت
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0111-2@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270111T160000
+DTEND;TZID=Africa/Cairo:20270111T173000
+SUMMARY:مذاكرة: Math 3 — مراجعة الأخطاء ونوم بدري
+DESCRIPTION:امتحانك بكرة 9 ص م 7 - الشاطبي (جلوس 3)
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Math 3 — مراجعة الأخطاء ونوم بدري
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0112-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270112T120000
+DTEND;TZID=Africa/Cairo:20270112T140000
+SUMMARY:راحة: راحة بعد امتحان Math 3
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: راحة: راحة بعد امتحان Math 3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0113-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270113T120000
+DTEND;TZID=Africa/Cairo:20270113T140000
+SUMMARY:مذاكرة: Multimedia — Images\, Color Models & Representation
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Multimedia — Images\, Color Models & Representation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0114-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270114T120000
+DTEND;TZID=Africa/Cairo:20270114T140000
+SUMMARY:مذاكرة: Multimedia — Audio & Video Formats
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Multimedia — Audio & Video Formats
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0114-2@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270114T163000
+DTEND;TZID=Africa/Cairo:20270114T173000
+SUMMARY:مذاكرة: Software — تأسيس خفيف: SDLC & Agile
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Software — تأسيس خفيف: SDLC & Agile
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0115-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270115T120000
+DTEND;TZID=Africa/Cairo:20270115T143000
+SUMMARY:مذاكرة: Multimedia — Compression (Huffman\, LZW\, JPEG\, MPEG)
+DESCRIPTION:ركزي على مسائل الحساب
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Multimedia — Compression (Huffman\, LZW\, JPEG\, MPEG)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0116-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270116T120000
+DTEND;TZID=Africa/Cairo:20270116T143000
+SUMMARY:مذاكرة: Multimedia — حل امتحانات سابقة Multimedia ومراجعة شاملة
+DESCRIPTION:امتحانك بكرة 9 ص دور 2 مبنى ب الطرقة - الشاطبي (جلوس 88)
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Multimedia — حل امتحانات سابقة Multimedia ومراجعة شاملة
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0117-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270117T120000
+DTEND;TZID=Africa/Cairo:20270117T133000
+SUMMARY:راحة: راحة بعد امتحان Multimedia
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: راحة: راحة بعد امتحان Multimedia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0117-2@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270117T153000
+DTEND;TZID=Africa/Cairo:20270117T171500
+SUMMARY:مذاكرة: Software — SDLC\, Process Models & Agile
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Software — SDLC\, Process Models & Agile
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0118-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270118T120000
+DTEND;TZID=Africa/Cairo:20270118T140000
+SUMMARY:مذاكرة: Software — Requirements & UML Diagrams
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Software — Requirements & UML Diagrams
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0119-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270119T120000
+DTEND;TZID=Africa/Cairo:20270119T140000
+SUMMARY:مذاكرة: Software — Design Patterns\, Architecture & Testing
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Software — Design Patterns\, Architecture & Testing
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:task-p-0120-1@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270120T120000
+DTEND;TZID=Africa/Cairo:20270120T143000
+SUMMARY:مذاكرة: Software — مراجعة نهائية وحل امتحانات سابقة Software
+DESCRIPTION:آخر امتحان بكرة 9 ص أمام مدرج 9 - الشاطبي (جلوس 30) — بالتوفيق يا ملك!
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:تذكير: مذاكرة: Software — مراجعة نهائية وحل امتحانات سابقة Software
+END:VALARM
+END:VEVENT
+END:VCALENDAR

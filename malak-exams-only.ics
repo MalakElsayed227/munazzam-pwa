@@ -1,0 +1,150 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Munazzam//Malak Fall 2026-2027//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مُنظّم — جدول ملك (خريف 2026-2027)
+X-WR-TIMEZONE:Africa/Cairo
+BEGIN:VTIMEZONE
+TZID:Africa/Cairo
+BEGIN:STANDARD
+DTSTART:19701030T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0200
+TZNAME:EET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:only-exam-ex-issues@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20261229T113000
+DTEND;TZID=Africa/Cairo:20261229T133000
+SUMMARY:امتحان: قضايا مجتمعيه — قضايا مجتمعية SIM محرم بك
+DESCRIPTION:المقرر: قضايا مجتمعية SIM محرم بك (040000100)\nرقم الجلوس: 20\nالمكان: قسم الفيزياء معمل المستوي الثالث - محرم بك
+LOCATION:قسم الفيزياء معمل المستوي الثالث - محرم بك
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:بكرة امتحان: قضايا مجتمعيه
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:بعد ساعتين امتحان: قضايا مجتمعيه — قسم الفيزياء معمل المستوي الثالث - محرم بك
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:only-exam-ex-game@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270102T090000
+DTEND;TZID=Africa/Cairo:20270102T110000
+SUMMARY:امتحان: Game Prog — برمجة الألعاب
+DESCRIPTION:المقرر: برمجة الألعاب (04170205)\nرقم الجلوس: 22\nالمكان: أمام مدرج 9 - الشاطبي
+LOCATION:أمام مدرج 9 - الشاطبي
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:بكرة امتحان: Game Prog
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:بعد ساعتين امتحان: Game Prog — أمام مدرج 9 - الشاطبي
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:only-exam-ex-ds@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270104T140000
+DTEND;TZID=Africa/Cairo:20270104T160000
+SUMMARY:امتحان: Data Structure — تراكيب بيانات
+DESCRIPTION:المقرر: تراكيب بيانات (04170206)\nرقم الجلوس: 3\nالمكان: قاعة 10 - الشاطبي
+LOCATION:قاعة 10 - الشاطبي
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:بكرة امتحان: Data Structure
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:بعد ساعتين امتحان: Data Structure — قاعة 10 - الشاطبي
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:only-exam-ex-dsci@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270109T090000
+DTEND;TZID=Africa/Cairo:20270109T110000
+SUMMARY:امتحان: Data Science — أدوات حسابية لعلم البيانات
+DESCRIPTION:المقرر: أدوات حسابية لعلم البيانات (04170204)\nرقم الجلوس: 18\nالمكان: قاعة 10 - الشاطبي
+LOCATION:قاعة 10 - الشاطبي
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:بكرة امتحان: Data Science
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:بعد ساعتين امتحان: Data Science — قاعة 10 - الشاطبي
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:only-exam-ex-math@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270112T090000
+DTEND;TZID=Africa/Cairo:20270112T110000
+SUMMARY:امتحان: Math 3 — رياضيات (3)
+DESCRIPTION:المقرر: رياضيات (3) (04170201)\nرقم الجلوس: 3\nالمكان: م 7 - الشاطبي
+LOCATION:م 7 - الشاطبي
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:بكرة امتحان: Math 3
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:بعد ساعتين امتحان: Math 3 — م 7 - الشاطبي
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:only-exam-ex-mm@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270117T090000
+DTEND;TZID=Africa/Cairo:20270117T110000
+SUMMARY:امتحان: Multimedia — نظم الوسائط المتعددة
+DESCRIPTION:المقرر: نظم الوسائط المتعددة (04170208)\nرقم الجلوس: 88\nالمكان: دور 2 مبنى ب الطرقة - الشاطبي
+LOCATION:دور 2 مبنى ب الطرقة - الشاطبي
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:بكرة امتحان: Multimedia
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:بعد ساعتين امتحان: Multimedia — دور 2 مبنى ب الطرقة - الشاطبي
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:only-exam-ex-sw@munazzam.app
+DTSTAMP:20261225T023235Z
+DTSTART;TZID=Africa/Cairo:20270121T090000
+DTEND;TZID=Africa/Cairo:20270121T110000
+SUMMARY:امتحان: Software — نظرية هندسة البرمجيات
+DESCRIPTION:المقرر: نظرية هندسة البرمجيات (04170207)\nرقم الجلوس: 30\nالمكان: أمام مدرج 9 - الشاطبي
+LOCATION:أمام مدرج 9 - الشاطبي
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:بكرة امتحان: Software
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:بعد ساعتين امتحان: Software — أمام مدرج 9 - الشاطبي
+END:VALARM
+END:VEVENT
+END:VCALENDAR
